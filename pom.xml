@@ -5,13 +5,15 @@
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
+  <!-- ===== Project Metadata ===== -->
   <groupId>edu.valencia.dms</groupId>
   <artifactId>movie-manager-dms</artifactId>
   <version>1.0.0</version>
-  <name>Movie Manager DMS</name>
-  <description>Phase 2 - Testing (JUnit 5, CLI)</description>
   <packaging>jar</packaging>
+  <name>Movie Manager DMS</name>
+  <description>Phase 3 - GUI Implementation (Swing, No Database)</description>
 
+  <!-- ===== Properties ===== -->
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -19,7 +21,9 @@
     <maven.surefire.version>3.2.5</maven.surefire.version>
   </properties>
 
+  <!-- ===== Dependencies ===== -->
   <dependencies>
+    <!-- JUnit 5 for unit testing -->
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter</artifactId>
@@ -28,8 +32,11 @@
     </dependency>
   </dependencies>
 
+  <!-- ===== Build Configuration ===== -->
   <build>
     <plugins>
+
+      <!-- Compiler Plugin: Ensures Java 17 compatibility -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
@@ -39,6 +46,7 @@
         </configuration>
       </plugin>
 
+      <!-- Surefire Plugin: Runs unit tests -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
@@ -48,6 +56,7 @@
         </configuration>
       </plugin>
 
+      <!-- JAR Plugin: Packages the GUI as an executable JAR -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-jar-plugin</artifactId>
@@ -55,12 +64,14 @@
         <configuration>
           <archive>
             <manifest>
+              <!-- Ensure the JAR launches the GUI -->
               <addClasspath>true</addClasspath>
-              <mainClass>dms.app.Main</mainClass>
+              <mainClass>dms.gui.GuiMain</mainClass>
             </manifest>
           </archive>
         </configuration>
       </plugin>
+
     </plugins>
   </build>
 </project>

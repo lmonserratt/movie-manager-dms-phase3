@@ -1,5 +1,10 @@
-dms/service/MovieManager.class
+dms/gui/MovieFormDialog.class
 dms/app/App.class
-dms/service/MovieManager$LoadReport.class
+dms/gui/MovieTableModel.class
 dms/app/Main.class
+dms/gui/Dialogs.class
+dms/gui/MovieManagerGUI.class
 dms/model/Movie.class
+dms/service/MovieManager.class
+dms/service/MovieManager$LoadReport.class
+dms/gui/GuiMain.class
