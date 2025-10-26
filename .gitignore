@@ -1,3 +1,6 @@
-out/classes/
-*.iml
+target/
+out/
 .idea/
+*.iml
+# Datos locales (opcional si no quieres subirlos)
+movies_sample.csv
